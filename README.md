@@ -1,14 +1,15 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm Emma 👋
 
-**(Your major) student · Future data analyst**
+**Finance student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-(Your photo goes here.)
+<img width="768" height="1024" alt="03B53C1B-D4B1-4763-B33D-427F50671CDC_1_105_c" src="https://github.com/user-attachments/assets/83d5f50f-809c-4fce-b405-63c9c2b57bb0" />
+
 
 ## About me
 
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-(Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
+I am a senior at the University of Delaware majoring in Finance with minors in Financial Technology and Economics. My interests include investment management, equity research, and financial markets. I enjoy exploring how financial analysis, technology, and data-driven insights can be used to make informed investment and business decisions.
 
 ## My skills
 
@@ -16,10 +17,10 @@
 
 | Skill | My level (1–5) |
 | --- | --- |
-| Excel | 3 |
-| Python | 1 |
-| Data visualization | 2 |
-| Machine learning | 1 |
+| Excel | 4 |
+| Python | 3 |
+| Data visualization | 3 |
+| Machine learning | 3 |
 | Presenting to a team | 3 |
 
 ## My projects
@@ -29,4 +30,4 @@
 
 ## Contact
 
-- LinkedIn: (paste your LinkedIn link here, or delete this line)
+

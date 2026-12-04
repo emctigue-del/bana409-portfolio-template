@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customer Churn Prediction | Emma McTigue</title>
+
+<style>
+:root {
+    --navy: #14283f;
+    --gold: #b69a60;
+    --ivory: #f7f5ef;
+    --white: #ffffff;
+    --text: #293746;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--ivory);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    background: var(--navy);
+    color: white;
+    padding: 55px 25px;
+    text-align: center;
+    border-bottom: 5px solid var(--gold);
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+header p {
+    color: #e4d7b9;
+}
+
+.back {
+    color: #e4d7b9;
+    text-decoration: none;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: var(--white);
+    padding: 24px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    border: 1px solid #e6e1d7;
+    border-top: 4px solid var(--gold);
+    box-shadow: 0 3px 12px rgba(20,40,63,0.05);
+}
+
+h2 {
+    font-family: Georgia, serif;
+    color: var(--navy);
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.tag {
+    display: inline-block;
+    background: #e9edf2;
+    color: var(--navy);
+    padding: 8px 16px;
+    margin: 4px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: var(--navy);
+    color: white;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    header {
+        padding: 35px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a class="back" href="../index.html">
+        &larr; Back to my portfolio
+    </a>
+    <h1>Predicting Which Customers Will Leave</h1>
+    <p>Project 1 | Decision Tree Analysis</p>
+</header>
+
+<main>
+
+<div class="card">
+    <h2>The Business Question</h2>
+    <p>Which SignalBay Wireless customers are likely to cancel?</p>
+</div>
+
+<div class="card">
+    <h2>The Data</h2>
+    <p>2,400 practice customers with their contract, monthly charge and support calls.</p>
+</div>
+
+<div class="card">
+    <h2>What I Did</h2>
+    <p>I trained a decision tree in Python to sort customers into "stay" and "leave".</p>
+</div>
+
+<div class="card">
+    <h2>What I Found</h2>
+    <p>Customers on month-to-month contracts who call support often are the most likely to leave.</p>
+</div>
+
+<div class="card">
+    <h2>Why It Matters</h2>
+    <p>The company can call these customers first and fix their problems before they cancel.</p>
+</div>
+
+<div class="card">
+    <h2>Tools</h2>
+    <span class="tag">Python</span>
+    <span class="tag">pandas</span>
+    <span class="tag">scikit-learn</span>
+</div>
+
+</main>
+
+<footer>
+    Emma McTigue | Professional Portfolio
+</footer>
+
+</body>
+</html>

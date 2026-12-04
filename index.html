@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emma McTigue | Portfolio</title>
+
+<style>
+:root {
+    --navy: #14283f;
+    --gold: #b69a60;
+    --ivory: #f7f5ef;
+    --white: #ffffff;
+    --text: #293746;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--ivory);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    background: var(--navy);
+    color: white;
+    padding: 55px 25px;
+    text-align: center;
+    border-bottom: 5px solid var(--gold);
+}
+
+header img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--gold);
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 17px;
+    color: #e4d7b9;
+    margin: 10px 0 0;
+}
+
+main {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    color: var(--navy);
+    font-size: 27px;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: var(--navy);
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.card {
+    background: var(--white);
+    padding: 24px;
+    margin-bottom: 16px;
+    border-radius: 10px;
+    border: 1px solid #e6e1d7;
+    box-shadow: 0 3px 12px rgba(20,40,63,0.05);
+}
+
+.date {
+    color: #65717e;
+    font-size: 14px;
+    margin-top: 0;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 7px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag {
+    background: #e9edf2;
+    color: var(--navy);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.project-card {
+    display: block;
+    text-decoration: none;
+    color: var(--navy);
+    background: white;
+    padding: 25px;
+    border: 1px solid #e6e1d7;
+    border-top: 4px solid var(--gold);
+    border-radius: 10px;
+    transition: 0.2s ease;
+}
+
+.project-card:hover,
+.project-card:focus-visible {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(20,40,63,0.12);
+}
+
+.linkedin {
+    display: inline-block;
+    background: var(--navy);
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: var(--navy);
+    color: white;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    header {
+        padding: 35px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="https://github.com/user-attachments/assets/83d5f50f-809c-4fce-b405-63c9c2b57bb0"
+         alt="My dog Coco">
+    <h1>Emma McTigue</h1>
+    <p>Finance Student | University of Delaware</p>
+</header>
+
+<main>
+
+<section>
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I am a finance student at the University of Delaware
+            with an expected graduation date of May 2027.
+            My coursework includes investments, international
+            finance, banking, and business computing.
+            Through my administrative experience, I have developed
+            practical skills in financial operations, organization,
+            and time management.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Experience</h2>
+
+    <div class="card">
+        <h3>Administrative Assistant</h3>
+        <p class="date">Bronxville, NY | Summers 2024–2026</p>
+        <ul>
+            <li>Coordinated scheduling for senior directors and managed overlapping calendars.</li>
+            <li>Processed accounts payable and financial entries using Xero accounting software.</li>
+            <li>Prepared and verified employee payroll deposits to ensure accuracy and timely processing.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Babysitter / Mother's Helper</h3>
+        <p class="date">New City, NY | September 2021 – August 2023</p>
+        <ul>
+            <li>Provided care for two elementary school-aged children.</li>
+            <li>Prepared meals and coordinated transportation to school and extracurricular activities.</li>
+            <li>Managed daily household responsibilities while supervising children, demonstrating multitasking and time-management skills.</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Education</h2>
+
+    <div class="card">
+        <h3>University of Delaware</h3>
+        <p>Lerner College of Business &amp; Economics</p>
+        <p>Bachelor of Science in Finance</p>
+        <p><strong>Expected Graduation:</strong> May 2027</p>
+        <p><strong>GPA:</strong> 3.55</p>
+        <p><strong>Honors:</strong> Dean's List — Fall 2023, Spring 2024, Fall 2024</p>
+
+        <h3>Relevant Coursework</h3>
+        <ul>
+            <li>Banking and Monetary Policy</li>
+            <li>Investments</li>
+            <li>Business Computing: Tools and Concepts</li>
+            <li>International Finance</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Women in Finance</h3>
+        <p class="date">Member | September 2023 – Present</p>
+        <p>Attend professional development workshops and networking events focused on careers in finance.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Skills</h2>
+
+    <div class="card">
+        <div class="skills">
+            <span class="tag">Microsoft Excel</span>
+            <span class="tag">Microsoft PowerPoint</span>
+            <span class="tag">Google Docs</span>
+            <span class="tag">Xero</span>
+            <span class="tag">Python</span>
+            <span class="tag">R</span>
+            <span class="tag">Social Media</span>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>My Projects</h2>
+
+    <div class="projects">
+        <a class="project-card" href="projects/project-1.html">
+            <h3>My First Project</h3>
+            <p>View project &rarr;</p>
+        </a>
+
+        <a class="project-card" href="projects/project-2.html">
+            <h3>My Second Project</h3>
+            <p>View project &rarr;</p>
+        </a>
+    </div>
+</section>
+
+<section>
+    <h2>Contact</h2>
+
+    <div class="card">
+        <a class="linkedin"
+           href="https://www.linkedin.com/in/emma-mctigue"
+           target="_blank"
+           rel="noopener noreferrer">
+            Connect with me on LinkedIn
+        </a>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    Emma McTigue | Professional Portfolio
+</footer>
+
+</body>
+</html>
